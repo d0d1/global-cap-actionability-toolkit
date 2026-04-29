@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
+  <identifier>SYNTH-INCOHERENT-TEMPORAL-001</identifier>
+  <sender>synthetic.example.org</sender>
+  <sent>2026-05-01T00:00:00Z</sent>
+  <status>Exercise</status>
+  <msgType>Alert</msgType>
+  <scope>Public</scope>
+  <note>SYNTHETIC - not a real alert</note>
+  <info>
+    <language>en-US</language>
+    <category>Met</category>
+    <event>Synthetic test event</event>
+    <urgency>Expected</urgency>
+    <severity>Moderate</severity>
+    <certainty>Likely</certainty>
+    <effective>2026-05-01T00:05:00Z</effective>
+    <onset>2026-05-01T04:00:00Z</onset>
+    <expires>2026-05-01T02:00:00Z</expires>
+    <area>
+      <areaDesc>Synthetic test area</areaDesc>
+      <polygon>38.0,-77.0 38.0,-76.0 39.0,-76.0 39.0,-77.0 38.0,-77.0</polygon>
+    </area>
+  </info>
+</alert>
